@@ -1,5 +1,5 @@
 # mimic_
-🚀 [mimc_] // Software Engineer & Security Researcher
+🚀 mimc_ // Software Engineer & Security Researcher
 Tempe, AZ 🌵 | TS/JS • Python • Linux • Security
 
 I’m a 24-year-old engineer obsessed with high-performance systems and iron-clad security. I don't just write code—I automate my entire life with Python, live in the Linux terminal, and spend my free time hunting for vulnerabilities in Bug Bounty programs.
